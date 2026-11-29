@@ -24,6 +24,6 @@ Installiere zuerst Streamall für dein Gerät. Die App prüft beim Start, ob es 
 
 Das optionale Portalpaket hat einen eigenen Update-Kanal. Auf Enigma2 wird es als separates IPK installiert. In Android und Desktop findest du es oben beim **S → Portale verwalten**.
 
-Unter **Einstellungen → Synchronisierung** kann ein eigener Streamall-Sync-Server über HTTPS verbunden werden. Synchronisiert werden Favoriten und Wiedergabepositionen. Auf Enigma2 findest du die Synchronisierung über **MENU** in den Streamall-Einstellungen.
+Unter **Einstellungen → Synchronisierung** kann ein eigener Streamall-Sync-Server über HTTPS verbunden werden. Synchronisiert werden Favoriten und Wiedergabepositionen. Auf Enigma2 findest du die Synchronisierung über **MENU** in den Streamall-Einstellungen. Für die QR-Anmeldung auf Enigma2 oder Google TV die HTTPS-Adresse eingeben und **Mit dem Handy anmelden** wählen. Auf Enigma2 öffnet **BLAU** den Code. In der angemeldeten Android-App **Geräte-QR-Code scannen** wählen und die Kopplung bestätigen. Ein bestehender Sync-Server benötigt dafür die aktuelle Serversoftware.
 
 Hier liegen die Beschreibung und die fertigen App-Pakete. Entwicklung und Builds laufen im internen Repository.
