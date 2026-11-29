@@ -20,7 +20,7 @@ Im Windows- und Linux-Player schalten die Vollbildtaste, **F** und **F11** in de
 
 ## Installation und Updates
 
-Installiere zuerst Streamall für dein Gerät. Die App prüft beim Start, ob es eine neuere Version gibt. Windows startet den Installer, Android und Android TV verwenden den Systemdialog. Falls ein alter Windows-Build beim Update `java/net/http/HttpClient` meldet, einmal den aktuellen MSI-Installer oben herunterladen und ausführen. Auf Enigma2 wird das Update über die App angeboten. Linux öffnet den Systeminstaller. Für die Wiedergabe unter Linux wird libmpv benötigt. Für das Linux-Portalpaket wird Python 3.11 bis 3.15 benötigt.
+Installiere zuerst Streamall für dein Gerät. Die App prüft beim Start, ob es eine neuere Version gibt. Windows öffnet Streamall nach einer erfolgreichen Installation erneut. Android und Android TV starten die Installation nach dem Download und zeigen erforderliche Systembestätigungen an. Falls ein alter Windows-Build beim Update `java/net/http/HttpClient` meldet, einmal den aktuellen MSI-Installer oben herunterladen und ausführen. Auf Enigma2 wird das Update über die App angeboten. Linux öffnet den Systeminstaller. Für die Wiedergabe unter Linux wird libmpv benötigt. Für das Linux-Portalpaket wird Python 3.11 bis 3.15 benötigt.
 
 Das optionale Portalpaket hat einen eigenen Update-Kanal. Auf Enigma2 wird es als separates IPK installiert. In Android und Desktop findest du es oben beim **S → Portale verwalten**.
 
